@@ -1,0 +1,2 @@
+# Test and evaluation extras (the app itself does not need these).
+pytest>=8.0

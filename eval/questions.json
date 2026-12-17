@@ -1,0 +1,436 @@
+[
+ {
+  "q": "How many credit hours do I need to graduate from the AI program?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "06-graduation-requirements.md",
+   "04-credit-hours-and-study-plan.md"
+  ],
+  "must_contain": "144",
+  "in_scope": true
+ },
+ {
+  "q": "What is the minimum number of credit hours per semester under the AI bylaw?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "04-credit-hours-and-study-plan.md"
+  ],
+  "must_contain": "9",
+  "in_scope": true
+ },
+ {
+  "q": "How many credit hours can I register if my CGPA is 3.20?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "04-credit-hours-and-study-plan.md"
+  ],
+  "must_contain": "21",
+  "in_scope": true
+ },
+ {
+  "q": "How many grade points is an A- worth in the AI bylaw?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "05-grading-and-gpa.md"
+  ],
+  "must_contain": "3.40",
+  "in_scope": true
+ },
+ {
+  "q": "What is the lowest passing grade in a course?",
+  "lang": "en",
+  "expect": [
+   "05-grading-and-gpa.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "1.00",
+  "in_scope": true
+ },
+ {
+  "q": "How is the cumulative GPA calculated?",
+  "lang": "en",
+  "expect": [
+   "05-grading-and-gpa.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "CGPA",
+  "in_scope": true
+ },
+ {
+  "q": "When does a student receive an academic warning?",
+  "lang": "en",
+  "expect": [
+   "07-academic-warning-and-dismissal.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "2.00",
+  "in_scope": true
+ },
+ {
+  "q": "When is a student dismissed because of academic warnings?",
+  "lang": "en",
+  "expect": [
+   "07-academic-warning-and-dismissal.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "four",
+  "in_scope": true
+ },
+ {
+  "q": "What is the prerequisite for Deep Learning AI413?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "AI312",
+  "in_scope": true
+ },
+ {
+  "q": "What are the requirements for the capstone project in the AI program?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "06-graduation-requirements.md"
+  ],
+  "must_contain": "AI463",
+  "in_scope": true
+ },
+ {
+  "q": "How long is the field training and what are its conditions?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "06-graduation-requirements.md"
+  ],
+  "must_contain": "six weeks",
+  "in_scope": true
+ },
+ {
+  "q": "How many marks is the final exam worth in a normal course?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "05-grading-and-gpa.md"
+  ],
+  "must_contain": "50",
+  "in_scope": true
+ },
+ {
+  "q": "Can I withdraw from a course after the tenth week?",
+  "lang": "en",
+  "expect": [
+   "08-withdrawal-deferral-and-summer.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "six weeks",
+  "in_scope": true
+ },
+ {
+  "q": "What is the maximum load in the summer term?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "08-withdrawal-deferral-and-summer.md"
+  ],
+  "must_contain": "9",
+  "in_scope": true
+ },
+ {
+  "q": "What attendance percentage do I need to sit the final exam?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "08-withdrawal-deferral-and-summer.md"
+  ],
+  "must_contain": "75",
+  "in_scope": true
+ },
+ {
+  "q": "How much is the tuition for the Faculty of Computers and Artificial Intelligence?",
+  "lang": "en",
+  "expect": [
+   "10-tuition-fees.md"
+  ],
+  "must_contain": "60,000",
+  "in_scope": true
+ },
+ {
+  "q": "What extra charges are added to the tuition?",
+  "lang": "en",
+  "expect": [
+   "10-tuition-fees.md"
+  ],
+  "must_contain": "3%",
+  "in_scope": true
+ },
+ {
+  "q": "How much is the application fee?",
+  "lang": "en",
+  "expect": [
+   "03-admission-and-registration.md",
+   "10-tuition-fees.md"
+  ],
+  "must_contain": "1,500",
+  "in_scope": true
+ },
+ {
+  "q": "What documents are required for the application?",
+  "lang": "en",
+  "expect": [
+   "03-admission-and-registration.md"
+  ],
+  "must_contain": "PDF",
+  "in_scope": true
+ },
+ {
+  "q": "What are the admission conditions for a science-stream student?",
+  "lang": "en",
+  "expect": [
+   "02-computers-ai-programs.md",
+   "14-bylaw-artificial-intelligence.md",
+   "03-admission-and-registration.md"
+  ],
+  "must_contain": "MATH 2",
+  "in_scope": true
+ },
+ {
+  "q": "Which faculties does the university have?",
+  "lang": "en",
+  "expect": [
+   "01-faculties-and-programs.md"
+  ],
+  "must_contain": "Computers",
+  "in_scope": true
+ },
+ {
+  "q": "What is the difference between Computer Science and Information Systems?",
+  "lang": "en",
+  "expect": [
+   "02-computers-ai-programs.md",
+   "01-faculties-and-programs.md"
+  ],
+  "must_contain": "Information Systems",
+  "in_scope": true
+ },
+ {
+  "q": "When was the university established?",
+  "lang": "en",
+  "expect": [
+   "00-about-university.md"
+  ],
+  "must_contain": "2022",
+  "in_scope": true
+ },
+ {
+  "q": "Who is the president of the university?",
+  "lang": "en",
+  "expect": [
+   "00-about-university.md"
+  ],
+  "must_contain": "Mohamed",
+  "in_scope": true
+ },
+ {
+  "q": "What are the working hours and the university email?",
+  "lang": "en",
+  "expect": [
+   "09-student-services-and-contacts.md",
+   "00-about-university.md"
+  ],
+  "must_contain": "info@asnu.edu.eg",
+  "in_scope": true
+ },
+ {
+  "q": "Does the university provide student housing?",
+  "lang": "en",
+  "expect": [
+   "09-student-services-and-contacts.md"
+  ],
+  "must_contain": "housing",
+  "in_scope": true
+ },
+ {
+  "q": "How many specialisations does the Computer Science program offer?",
+  "lang": "en",
+  "expect": [
+   "13-bylaw-computer-science.md",
+   "01-faculties-and-programs.md"
+  ],
+  "must_contain": "Multimedia",
+  "in_scope": true
+ },
+ {
+  "q": "Which courses are in level 3 of Software Engineering?",
+  "lang": "en",
+  "expect": [
+   "12-bylaw-software-engineering.md"
+  ],
+  "must_contain": "SE331",
+  "in_scope": true
+ },
+ {
+  "q": "What is the maximum study duration in the AI bylaw?",
+  "lang": "en",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "04-credit-hours-and-study-plan.md"
+  ],
+  "must_contain": "eight",
+  "in_scope": true
+ },
+ {
+  "q": "What is the minimum duration to graduate?",
+  "lang": "en",
+  "expect": [
+   "06-graduation-requirements.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "six",
+  "in_scope": true
+ },
+ {
+  "q": "كام ساعة معتمدة محتاج عشان أتخرج من برنامج الذكاء الاصطناعي؟",
+  "lang": "ar",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "06-graduation-requirements.md",
+   "04-credit-hours-and-study-plan.md"
+  ],
+  "must_contain": "144",
+  "in_scope": true
+ },
+ {
+  "q": "إيه الحد الأدنى للساعات المسجلة في الفصل؟",
+  "lang": "ar",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "04-credit-hours-and-study-plan.md"
+  ],
+  "must_contain": "9",
+  "in_scope": true
+ },
+ {
+  "q": "إمتى الطالب بياخد إنذار أكاديمي؟",
+  "lang": "ar",
+  "expect": [
+   "07-academic-warning-and-dismissal.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "2.00",
+  "in_scope": true
+ },
+ {
+  "q": "إيه المتطلبات السابقة لمقرر التعلم العميق AI413؟",
+  "lang": "ar",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "AI312",
+  "in_scope": true
+ },
+ {
+  "q": "إيه مصروفات كلية الحاسبات والذكاء الاصطناعي؟",
+  "lang": "ar",
+  "expect": [
+   "10-tuition-fees.md"
+  ],
+  "must_contain": "60,000",
+  "in_scope": true
+ },
+ {
+  "q": "ينفع أسحب مادة إمتى؟",
+  "lang": "ar",
+  "expect": [
+   "08-withdrawal-deferral-and-summer.md",
+   "14-bylaw-artificial-intelligence.md"
+  ],
+  "must_contain": "أسابيع",
+  "in_scope": true
+ },
+ {
+  "q": "إيه شروط القبول لطالب علمي علوم؟",
+  "lang": "ar",
+  "expect": [
+   "02-computers-ai-programs.md",
+   "14-bylaw-artificial-intelligence.md",
+   "03-admission-and-registration.md"
+  ],
+  "must_contain": "MATH 2",
+  "in_scope": true
+ },
+ {
+  "q": "إيه الكليات الموجودة في الجامعة؟",
+  "lang": "ar",
+  "expect": [
+   "01-faculties-and-programs.md"
+  ],
+  "must_contain": "الحاسبات",
+  "in_scope": true
+ },
+ {
+  "q": "إيه مواعيد العمل وإيميل الجامعة؟",
+  "lang": "ar",
+  "expect": [
+   "09-student-services-and-contacts.md",
+   "00-about-university.md"
+  ],
+  "must_contain": "info@asnu.edu.eg",
+  "in_scope": true
+ },
+ {
+  "q": "كام درجة الامتحان النهائي في المقرر العادي؟",
+  "lang": "ar",
+  "expect": [
+   "14-bylaw-artificial-intelligence.md",
+   "05-grading-and-gpa.md"
+  ],
+  "must_contain": "50",
+  "in_scope": true
+ },
+ {
+  "q": "What is the capital of France?",
+  "lang": "en",
+  "expect": [],
+  "must_contain": "",
+  "in_scope": false
+ },
+ {
+  "q": "How much does a software engineer earn in Cairo?",
+  "lang": "en",
+  "expect": [],
+  "must_contain": "",
+  "in_scope": false
+ },
+ {
+  "q": "Who won the 2026 World Cup?",
+  "lang": "en",
+  "expect": [],
+  "must_contain": "",
+  "in_scope": false
+ },
+ {
+  "q": "What is the deadline for the NLP course project?",
+  "lang": "en",
+  "expect": [],
+  "must_contain": "",
+  "in_scope": false
+ },
+ {
+  "q": "How do I cook koshari?",
+  "lang": "en",
+  "expect": [],
+  "must_contain": "",
+  "in_scope": false
+ },
+ {
+  "q": "What is the Wi-Fi password in the faculty building?",
+  "lang": "en",
+  "expect": [],
+  "must_contain": "",
+  "in_scope": false
+ }
+]
