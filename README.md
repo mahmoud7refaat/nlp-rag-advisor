@@ -1,6 +1,6 @@
 # Academic Advisor — a grounded RAG chatbot for Assiut National University
 
-[![tests](https://img.shields.io/badge/tests-22%20passed-brightgreen)](.github/workflows/ci.yml)
+[![tests](https://img.shields.io/badge/tests-22%20passed-brightgreen)](tests/)
 [![eval](https://img.shields.io/badge/eval%20hit%404-90%25-blue)](eval/report.md)
 [![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)](requirements.txt)
 
