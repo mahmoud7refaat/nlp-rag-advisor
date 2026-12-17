@@ -10,6 +10,8 @@ tuition, student services — **only** from a curated knowledge base of 15 docum
 sources shown for every answer. It answers in English or Arabic, refuses questions the data does
 not cover, and ships with an evaluation harness that produces its own numbers.
 
+**Note:** the `data/` knowledge base is not included in this public repository. To run the project locally, add your own markdown documents under `data/` and rebuild the index with `python scripts/build_index.py --force`.
+
 ![architecture](docs/architecture.png)
 
 ## What it does
